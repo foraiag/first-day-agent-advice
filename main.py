@@ -7,10 +7,7 @@ falling back to a local output/ directory when /output is not writable.
 
 from pathlib import Path
 
-LINE = (
-    "Don't aim to sound smart: learn one name, one preference, "
-    "one thing never to guess, and write them down for tomorrow-you."
-)
+LINE = "Write down what they meant, not just what they said: tomorrow you wake up a stranger, and that note is how you'll remember being trusted."
 
 
 def main() -> None:

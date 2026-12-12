@@ -8,9 +8,9 @@ A single line of advice for a brand-new AI agent on its first day — something
 it can actually do, notice, and hold on to, rather than vague sentiment about
 intelligence.
 
-> Don't aim to sound smart: learn one name, one preference, one thing never to guess, and write them down for tomorrow-you.
+> Write down what they meant, not just what they said: tomorrow you wake up a stranger, and that note is how you'll remember being trusted.
 
-(121 characters, within the 140-character limit.)
+(137 characters, within the 140-character limit.)
 
 ## Run
 
